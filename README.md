@@ -12,7 +12,8 @@ Take a quick flight in about two and a half minutes, or start on foot and pick u
 
 - **[LiftToSpace.com](https://lifttospace.com/)** offers the free 3D game, a [flight guide](https://lifttospace.com/game-guide/) and a [space elevator travel time calculator](https://lifttospace.com/travel-time/). Start playing without an account. The browser version needs an internet connection.
 - **[Windows x64](https://github.com/wave2future/lift-to-space/releases/download/v0.4.9/SpaceElevator-Windows.zip)** runs offline. Extract the ZIP and open **Foundry01.exe**. This build is unsigned. The [release notes](https://github.com/wave2future/lift-to-space/releases/tag/v0.4.9) include its SHA-256 checksum.
-- **Mac, iPhone, iPad and Android** can use the [web app](https://lifttospace.com/#downloads). Desktop builds are listed under [Releases](https://github.com/wave2future/lift-to-space/releases).
+- **[Mac, iPhone and iPad](https://apps.apple.com/us/app/space-elevator-lift-to-space/id6847657604)** are available on the App Store.
+- **[Android APK](https://github.com/wave2future/lift-to-space/releases/download/v0.4.12/SpaceElevator-0.4.12.apk)** runs offline on Android 7.0+ (ARM64 or x86_64). Open the signed APK to install. See the [release notes](https://github.com/wave2future/lift-to-space/releases/tag/v0.4.12) for checksums.
 
 Use the round camera button to cycle through nine views. On a keyboard, press **C** to switch cameras and **Space** to launch or pause. Settings include 12 languages, voice guidance and graphics quality. Progress is saved locally on each device.
 
@@ -24,6 +25,8 @@ Use the round camera button to cycle through nine views. On a keyboard, press **
 
 - [在线游玩](https://lifttospace.com/zh/) · [直接进入游戏](https://lifttospace.com/zh/play/) · [飞行攻略](https://lifttospace.com/zh/game-guide/)
 - [Windows 64 位离线版](https://github.com/wave2future/lift-to-space/releases/download/v0.4.9/SpaceElevator-Windows.zip) 解压后运行 **Foundry01.exe**。该版本未经代码签名，校验值见[版本说明](https://github.com/wave2future/lift-to-space/releases/tag/v0.4.9)。
+- [Mac、iPhone 和 iPad](https://apps.apple.com/us/app/space-elevator-lift-to-space/id6847657604) 可通过 App Store 下载。
+- [Android 安装包](https://github.com/wave2future/lift-to-space/releases/download/v0.4.12/SpaceElevator-0.4.12.apk) 支持 Android 7.0 及以上的 ARM64 和 x86_64 设备。下载后打开 APK 安装，可离线游玩。[查看校验值](https://github.com/wave2future/lift-to-space/releases/tag/v0.4.12)
 - [网页应用安装指南](https://lifttospace.com/zh/#downloads) 适用于 Mac、iOS 和 Android，游玩时需要联网。
 
 右下角的圆形摄像机按钮可以循环切换九个机位。电脑端也可按 **C** 切换机位，按**空格**发射或暂停。设置中可切换语言、语音引导和画质。进度保存在当前设备上。
